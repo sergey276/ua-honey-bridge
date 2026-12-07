@@ -81,18 +81,18 @@ footer{background:var(--d);color:#fff;text-align:center;padding:1.5rem 1rem;font
 <textarea name="msg" rows="4" placeholder="Expected volume per month, delivery address..."></textarea>
 <button class="btn" type="submit">Send request</button>
 </form>
-<p class="note">The button opens your e-mail program with a ready message. Contact: <a href="mailto:EMAIL@EXAMPLE.COM">EMAIL@EXAMPLE.COM</a></p>
+<p class="note">The button opens your e-mail program with a ready message. Contact: <a href="mailto:ss7206478@gmail.com">ss7206478@gmail.com</a></p>
 </section>
 
 <footer>
-<p>© Serhii Semenov, 2026 · <a href="mailto:EMAIL@EXAMPLE.COM">EMAIL@EXAMPLE.COM</a></p>
+<p>© Serhii Semenov, 2026 · <a href="mailto:ss7206478@gmail.com">ss7206478@gmail.com</a></p>
 <p>Навчальний демонстраційний сайт (educational demonstration website). Група ФМТП 1-1з.</p>
 </footer>
 <script>
 document.getElementById('f').addEventListener('submit',function(e){
 e.preventDefault();var d=new FormData(this);
 var b='Company: '+d.get('company')+'\nEmail: '+d.get('email')+'\nProduct: '+d.get('product')+'\n\n'+d.get('msg');
-location.href='mailto:EMAIL@EXAMPLE.COM?subject='+encodeURIComponent('Offer request: '+d.get('product'))+'&body='+encodeURIComponent(b);
+location.href='mailto:ss7206478@gmail.com?subject='+encodeURIComponent('Offer request: '+d.get('product'))+'&body='+encodeURIComponent(b);
 });
 </script>
 </body>
